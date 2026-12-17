@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0f0f0f;
+  --color-gold: #c9a24b;
+  --font-display: "Playfair Display", serif;
+}
+
+input:-webkit-autofill {
+  -webkit-text-fill-color: #fff;
+  box-shadow: 0 0 0 1000px #1a1a1a inset;
+  caret-color: #fff;
+}
