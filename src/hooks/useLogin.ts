@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router";
+import {  useNavigate } from "react-router";
 import { useForm } from "./useForm";
 import type{ LoginData } from "../types/user";
 import type { FieldErrors } from "../types/api";
@@ -25,7 +25,8 @@ export default function useLogin(){
         setServerError('')
     
         try {
-          await login(values)
+          const data = await login(values);
+          localStorage.setItem('token', data.token);
           nav('/main')
         } catch (err) {
           if (err instanceof ApiError && err.status === 422) {
