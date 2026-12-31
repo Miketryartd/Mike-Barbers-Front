@@ -6,5 +6,5 @@ export function register(data: RegisterData){
 }
 
 export function login(data: LoginData){
-    return apiClient<User>('/login', {method: 'POST', body:data})
+    return apiClient<{ user: User; token: string }>('/login', {method: 'POST', body: data})
 }
